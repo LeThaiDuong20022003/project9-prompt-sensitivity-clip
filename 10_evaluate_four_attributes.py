@@ -34,7 +34,7 @@ def find_best_threshold(labels, scores):
     best_threshold = 0.5
     best_f1 = -1.0
 
-    for threshold in np.arange(0.05, 0.96, 0.01):
+    for threshold in np.arange(0.01, 0.96, 0.01):
         predictions = (scores >= threshold).astype(int)
 
         current_f1 = f1_score(

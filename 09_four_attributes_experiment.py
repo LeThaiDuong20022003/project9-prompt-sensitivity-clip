@@ -8,7 +8,7 @@ from transformers import CLIPProcessor, CLIPModel
 
 
 MODEL_NAME = "openai/clip-vit-base-patch32"
-NUMBER_OF_IMAGES = 900
+NUMBER_OF_IMAGES = 5000
 SEED = 2026
 
 
